@@ -39,25 +39,32 @@ let charity = {
 
 for (let items of charity.data) {
   let card = document.createElement("div");
-  card.classList.add("card");
+  card.classList.add("card", "h-100");
 
-  let container = document.createElement("div");
-  container.classList.add("container");
+  let body = document.createElement("div");
+  body.classList.add("card-body");
 
   let title = document.createElement("h5");
-  title.classList.add("product-name");
+  title.classList.add("card-title", "fw-bold");
   title.innerHTML = items.title;
 
-  let description = document.createElement("div");
+  let description = document.createElement("p");
+  description.classList.add("card-text");
   description.innerHTML = items.description;
 
-  let progress = document.createElement("div");
+  let progress = document.createElement("p");
+  progress.classList.add("text-success", "fw-semibold");
   progress.innerHTML = items.progress;
 
-  container.appendChild(title);
-  container.appendChild(description);
-  container.appendChild(progress);
+  let donateLink = document.createElement("a");
+  donateLink.href = "donate.html";
+  donateLink.classList.add("btn", "btn-success", "btn-sm", "donate-link");
+  donateLink.textContent = "Đóng góp ngay";
 
-  card.appendChild(container);
+  body.appendChild(title);
+  body.appendChild(description);
+  body.appendChild(progress);
+  body.appendChild(donateLink);
+  card.appendChild(body);
   document.getElementById("charity-list").appendChild(card);
 }
