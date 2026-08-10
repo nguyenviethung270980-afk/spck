@@ -13,7 +13,7 @@ body {
   padding: 20px;
   border: 1px solid #ccc;
 }
-  
+
 h1,
 h2 {
   color: #2f6b2f;
@@ -68,14 +68,4 @@ h2 {
   grid-template-columns: repeat(4, 30px);
   gap: 4px;
   margin: 10px 0;
-}
-
-.qr-cell {
-  width: 30px;
-  height: 30px;
-  background: #ddd;
-}
-
-.qr-cell.dark {
-  background: #2f6b2f;
 }
